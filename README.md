@@ -11,7 +11,7 @@ Tested on **Valheim 1.0.32 (Deep North, Steam build 27032906)** for single-playe
 ## What is included
 
 - **Free Cheat Engine Table (`Valheim_EN_v1.0.CT` + `Valheim_RU_v1.0.CT`):** 20 reversible Mono scripts available right now in [GitHub Releases](https://github.com/neoru-droid/valheim-mod-ru/releases).
-- **Runic Shield of Valhalla (Mod Menu v1.0):** 14-day early access on [Boosty](https://boosty.to/cd_tixo), then opens here on GitHub Releases and on the [catalog page](https://neoru-droid.com/en/games/valheim/).
+- **Runic Shield of Valhalla (Mod Menu v1.0):** 30-day early access on [Boosty](https://boosty.to/cd_tixo), then opens here on GitHub Releases and on the [catalog page](https://neoru-droid.com/en/games/valheim/).
 
 ### Mod Menu Highlights
 
@@ -51,7 +51,7 @@ Tested on **Valheim 1.0.32 (Deep North, Steam build 27032906)** for single-playe
 ## Что входит в релиз
 
 - **Бесплатная таблица Cheat Engine (`Valheim_RU_v1.0.CT` и `Valheim_EN_v1.0.CT`):** 20 обратимых скриптов уже лежат в [GitHub Releases](https://github.com/neoru-droid/valheim-mod-ru/releases).
-- **Мод-меню «Рунный Щит Вальгаллы» v1.0:** первые 14 дней в раннем доступе на [Boosty](https://boosty.to/cd_tixo), на 15-й день открывается здесь в Releases и на [витрине каталога](https://neoru-droid.com/games/valheim/).
+- **Мод-меню «Рунный Щит Вальгаллы» v1.0:** первые 30 дней в раннем доступе на [Boosty](https://boosty.to/cd_tixo), на 31-й день открывается здесь в Releases и на [витрине каталога](https://neoru-droid.com/games/valheim/).
 
 ### Возможности мод-меню
 
